@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kato Steak House — Accra</title>
+  <meta name="description" content="Kato Steak House — Luxury steakhouse in Accra. Prime cuts, open flame grilling, Ghanaian flavors." />
+  <link rel="icon" href="assets/favicon.svg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small custom rules that supplement Tailwind */
+    .accent { color: #b6872b; } /* luxury gold accent */
+    .accent-bg { background-color: rgba(182,135,43,0.06); }
+  </style>
+</head>
+<body class="antialiased bg-white text-gray-900">
+  <header class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="assets/logo.svg" alt="Kato Steak House logo" class="h-10 w-auto" />
+      <div class="hidden sm:block">
+        <div class="font-semibold text-lg">Kato Steak House</div>
+        <div class="text-sm text-gray-600">Accra — Luxury Steaks</div>
+      </div>
+    </a>
+    <nav class="hidden md:flex gap-6 items-center text-sm">
+      <a href="index.html" class="hover:underline">Home</a>
+      <a href="about.html" class="hover:underline">About</a>
+      <a href="menu.html" class="hover:underline">Menu</a>
+      <a href="contact.html" class="px-4 py-2 border border-gray-900 rounded-md">Contact</a>
+    </nav>
+    <button id="navToggle" class="md:hidden" aria-label="Open menu">☰</button>
+  </header>
+
+  <div id="mobileNav" class="md:hidden px-6 pb-6 hidden">
+    <nav class="flex flex-col gap-3">
+      <a href="index.html" class="block">Home</a>
+      <a href="about.html" class="block">About</a>
+      <a href="menu.html" class="block">Menu</a>
+      <a href="contact.html" class="block">Contact</a>
+    </nav>
+  </div>
+
+  <main class="max-w-6xl mx-auto px-6">
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center py-12">
+      <div>
+        <p class="text-sm text-gray-600">Luxury • Flame-Grilled • Ghanaian Soul</p>
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight mt-3">Kato Steak House</h1>
+        <p class="mt-4 text-gray-700 max-w-xl">Prime cuts, perfected over open flame. A refined steakhouse experience in the heart of Accra — where luxury meets authentic Ghanaian spice.</p>
+        <div class="mt-6 flex gap-4">
+          <a href="menu.html" class="px-6 py-3 bg-black text-white rounded-md">View Menu</a>
+          <a href="contact.html" class="px-6 py-3 border border-gray-800 rounded-md">Reserve / Order</a>
+        </div>
+      </div>
+      <div class="rounded-lg overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=2b6f1c4b4f8e2b0c8f2c2d9a9c77c3b2" alt="Luxury steak plated" class="w-full h-80 object-cover">
+      </div>
+    </section>
+
+    <section class="py-8">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 border rounded-md">
+          <h3 class="font-semibold">Private Dining</h3>
+          <p class="mt-2 text-sm text-gray-600">Intimate rooms for groups, private sommelier service, curated menus.</p>
+        </div>
+        <div class="p-6 border rounded-md accent-bg">
+          <h3 class="font-semibold">Signature Cuts</h3>
+          <p class="mt-2 text-sm text-gray-600">Hand-selected dry-aged and wet-aged steaks, grilled to precise temperature.</p>
+        </div>
+        <div class="p-6 border rounded-md">
+          <h3 class="font-semibold">Ghanaian Touch</h3>
+          <p class="mt-2 text-sm text-gray-600">Local spices and sides that honor Ghanaian culinary tradition.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12">
+      <h2 class="text-2xl font-semibold">PrimeCut Signature Menu</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <article class="border rounded-lg p-5 flex gap-4">
+          <img class="w-28 h-20 object-cover rounded" src="https://images.unsplash.com/photo-1542365887-1dbd3b8a6b9b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=5f1b3b9f4d2e0b6f9c8a2c5b6e7f3c1a" alt="Gold Coast Ribeye">
+          <div>
+            <h4 class="font-semibold">The Gold Coast Ribeye</h4>
+            <p class="text-sm text-gray-600 mt-1">Juicy, marbled perfection — grilled over open flame and finished with sea salt and garlic butter.</p>
+            <div class="mt-2 text-sm font-medium">GHS 585</div>
+          </div>
+        </article>
+
+        <article class="border rounded-lg p-5 flex gap-4">
+          <img class="w-28 h-20 object-cover rounded" src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=2b6f1c4b4f8e2b0c8f2c2d9a9c77c3b2" alt="Black Pepper Tenderloin">
+          <div>
+            <h4 class="font-semibold">Black Pepper Tenderloin</h4>
+            <p class="text-sm text-gray-600 mt-1">Premium tenderloin seasoned with cracked black pepper and finished with red wine reduction.</p>
+            <div class="mt-2 text-sm font-medium">GHS 510</div>
+          </div>
+        </article>
+      </div>
+      <div class="mt-6">
+        <a href="menu.html" class="text-sm hover:underline">View full menu</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-12 border-t py-8">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between">
+      <div>
+        <div class="font-semibold">Kato Steak House</div>
+        <div class="text-sm text-gray-600">Accra, Ghana</div>
+      </div>
+      <div class="mt-4 md:mt-0 text-sm text-gray-600">
+        <div>Email: <a href="mailto:order@katosteak.com" class="accent">order@katosteak.com</a></div>
+        <div class="mt-2">Built for GitHub Pages — custom domain ready</div>
+      </div>
+    </div>
+  </footer>
+
+<script>
+  // Mobile nav toggle
+  document.getElementById('navToggle').addEventListener('click', function(){
+    var m = document.getElementById('mobileNav');
+    if (m.classList.contains('hidden')) m.classList.remove('hidden'); else m.classList.add('hidden');
+  });
+</script>
+</body>
+</html>

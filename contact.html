@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Kato Steak House</title>
+  <meta name="description" content="Contact Kato Steak House — Accra. Reserve a table or send an order." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>.accent { color: #b6872b; }</style>
+</head>
+<body class="antialiased bg-white text-gray-900">
+  <header class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="assets/logo.svg" alt="Kato logo" class="h-10" />
+      <div class="hidden sm:block">
+        <div class="font-semibold text-lg">Kato Steak House</div>
+      </div>
+    </a>
+    <nav class="hidden md:flex gap-6 text-sm">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html" class="font-medium">Contact</a>
+    </nav>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-6 py-8">
+    <h1 class="text-3xl font-bold">Reserve or Place an Order</h1>
+    <p class="mt-2 text-sm text-gray-600">Complete the form below. Submitting will open your email client pre-filled to send to <strong>order@katosteak.com</strong>. If you prefer, email directly.</p>
+
+    <form id="contactForm" class="mt-6 space-y-4">
+      <div>
+        <label class="block text-sm font-medium">Name</label>
+        <input required name="name" id="name" class="mt-1 block w-full border rounded p-2" placeholder="Full name">
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium">Email</label>
+        <input required type="email" name="email" id="email" class="mt-1 block w-full border rounded p-2" placeholder="you@example.com">
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium">Order / Message</label>
+        <textarea required name="message" id="message" rows="6" class="mt-1 block w-full border rounded p-2" placeholder="Write your order or reservation details..."></textarea>
+      </div>
+
+      <div>
+        <button type="submit" class="px-6 py-3 bg-black text-white rounded">Send to order@katosteak.com</button>
+      </div>
+    </form>
+
+    <noscript class="block mt-4 text-sm text-gray-600">JavaScript is required to pre-fill your email client. You can email order@katosteak.com manually.</noscript>
+  </main>
+
+  <footer class="mt-12 border-t py-8">
+    <div class="max-w-6xl mx-auto px-6 flex justify-between text-sm text-gray-600">
+      <div>Kato Steak House — Accra</div>
+      <div><a href="mailto:order@katosteak.com" class="accent">order@katosteak.com</a></div>
+    </div>
+  </footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var name = document.getElementById('name').value.trim();
+  var email = document.getElementById('email').value.trim();
+  var message = document.getElementById('message').value.trim();
+  if(!name || !email || !message){ alert('Please complete all fields.'); return; }
+  var subject = 'Kato Steak House Order / Reservation – ' + name;
+  var body = 'Name: ' + name + '\nEmail: ' + email + '\n\n' + message;
+  // open user's email client with prefilled subject and body
+  window.location.href = 'mailto:order@katosteak.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
